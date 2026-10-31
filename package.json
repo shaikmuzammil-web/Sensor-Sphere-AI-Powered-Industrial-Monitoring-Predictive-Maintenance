@@ -1,0 +1,19 @@
+{
+  "name": "sensorsphere-project",
+  "version": "1.0.0",
+  "description": "SensorSphere — AI-Powered Industrial Monitoring & Predictive Maintenance Dashboard",
+  "scripts": {
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "ddev": "npm run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "simulate": "npm --prefix backend run simulate",
+    "ingest:serial": "npm --prefix backend run ingest:serial"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
